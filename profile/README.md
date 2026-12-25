@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gist.githubusercontent.com/GravityScriptsV2/629bebcf0c42624db09cdc686986dd7e/raw/e1f162b231b6f0182fa1f7d1ca9e7f4510db320e/venoxity-logo-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://gist.githubusercontent.com/GravityScriptsV2/629bebcf0c42624db09cdc686986dd7e/raw/e1f162b231b6f0182fa1f7d1ca9e7f4510db320e/venoxity-logo-light.svg">
-  <img alt="Venoxity Development" src="https://gist.githubusercontent.com/GravityScriptsV2/629bebcf0c42624db09cdc686986dd7e/raw/e1f162b231b6f0182fa1f7d1ca9e7f4510db320e/venoxity-logo-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://gist.githubusercontent.com/GravityScriptsV2/90377ba6703dfcbb7a887b9bdbd8934f/raw/c01e521841bb09c2ef56f15c145b4fa619bc3272/venoxity-logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://gist.githubusercontent.com/GravityScriptsV2/90377ba6703dfcbb7a887b9bdbd8934f/raw/c01e521841bb09c2ef56f15c145b4fa619bc3272/venoxity-logo-light.svg">
+  <img alt="Venoxity Development" src="https://gist.githubusercontent.com/GravityScriptsV2/90377ba6703dfcbb7a887b9bdbd8934f/raw/c01e521841bb09c2ef56f15c145b4fa619bc3272/venoxity-logo-light.svg">
 </picture>
 
 ## About Us
