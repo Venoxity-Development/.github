@@ -1,5 +1,3 @@
-# Venoxity Development
-
 <br>
 
 ![Venoxity Development](https://gist.githubusercontent.com/GravityScriptsV2/9215f66ef49bc33886281b044ff337a0/raw/e81f811cd85d12c43ba2547563172a93dec0caba/venoxity-logo-dark.svg)
