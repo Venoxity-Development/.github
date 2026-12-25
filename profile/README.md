@@ -10,6 +10,6 @@
 
 ## About Us
 
-**Venoxity Development** builds software designed to solve real problems, improve experiences, and deliver lasting value—not just work on paper.
+**Venoxity Development** builds software designed to solve real problems, improve experiences, and deliver lasting value, not just work on paper.
 
 From custom applications and game-related projects to developer tools and community-focused solutions, our focus is turning ideas into dependable products.
